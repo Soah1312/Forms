@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Contact Manager</h1>
+            <p>Manage your contacts easily.</p>
+        </header>
+
+        <section class="form-section">
+            <form id="contact-form">
+                <input type="hidden" id="edit-id">
+                <div class="input-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="input-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="number" id="phone" required>
+                </div>
+                <button type="submit" id="submit-btn" class="btn primary-btn">Add Contact</button>
+            </form>
+        </section>
+
+        <section class="list-section">
+            <div class="list-header">
+                <h2>Your Contacts</h2>
+                <div class="search-container">
+                    <input type="text" id="search" placeholder="Search by name or email...">
+                </div>
+            </div>
+            
+            <ul id="contact-list" class="contact-list">
+                <!-- Contact items will be dynamically injected here -->
+            </ul>
+        </section>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
