@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Manager</title>
+    <title>FSD JavaScript</title>
     <link rel="stylesheet" href="style.css">
     <!-- Google Fonts for modern typography -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,13 +13,11 @@
 <body>
     <div class="container">
         <header>
-            <h1>Contact Manager</h1>
-            <p>Manage your contacts easily.</p>
+            <h1>FSD JavaScript</h1>
         </header>
 
         <section class="form-section">
             <form id="contact-form">
-                <input type="hidden" id="edit-id">
                 <div class="input-group">
                     <label for="name">Name</label>
                     <input type="text" id="name" required>
@@ -32,21 +30,19 @@
                     <label for="phone">Phone Number</label>
                     <input type="number" id="phone" required>
                 </div>
-                <button type="submit" id="submit-btn" class="btn primary-btn">Add Contact</button>
-            </form>
-        </section>
-
-        <section class="list-section">
-            <div class="list-header">
-                <h2>Your Contacts</h2>
-                <div class="search-container">
-                    <input type="text" id="search" placeholder="Search by name or email...">
+                <div class="input-group">
+                    <label for="gender">Gender</label>
+                    <select id="gender" required>
+                        <option value="" disabled selected>Select gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Other</option>
+                        <option value="prefer-not">Prefer not to say</option>
+                    </select>
                 </div>
-            </div>
-            
-            <ul id="contact-list" class="contact-list">
-                <!-- Contact items will be dynamically injected here -->
-            </ul>
+                <button type="submit" id="submit-btn" class="btn primary-btn">Submit</button>
+            </form>
+            <p id="success-msg" style="display:none; color: #10b981; font-weight: 600; margin-top: 1rem; text-align: center;">Form submission successful!</p>
         </section>
     </div>
     
